@@ -1,0 +1,27 @@
+{
+  "short_name": "Clock",
+  "name": "Clock",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "Clock-icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "Clock-icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/chrono_force/",
+  "display": "standalone",
+  "background_color": "#0c0c0c",
+  "scope": "/chrono_force/",
+  "id": "/chrono_force/",
+  "theme_color": "#0c0c0c"
+}
